@@ -1,0 +1,9 @@
+.ban{
+    background-color: #e4f2fd;
+    margin-top:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding:50px 0;
+}
